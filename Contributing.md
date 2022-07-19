@@ -5,18 +5,19 @@
 ### Environment
 
 1. Make sure you have [Poetry](https://python-poetry.org/docs/master/#installing-with-the-official-installer) installed & a Python version greater than 3.9 on your system.
-1. Next, Run `poetry install` to install development dependencies.
+1. Next, Run `poetry install` inside the backend folder to install development dependencies.
 1. Run `poetry shell`
 
 ## Frontend:
 
 1. Install [Flutter](https://docs.flutter.dev/get-started/install)
-1. Either setup a native device or web (not an Android or iOS emulator) as we are not going to be making a mobile app in the near future.
-1. Setup appropriate tooling for your editor of choice & start hacking on it!
+1. Everything for frontend is in the frontend folder. 
+2. Either set up a native device or web (not an Android or iOS emulator) as we are not going to be making a mobile app in the near future.
+3. Setup appropriate tooling for your editor of choice & start hacking on it!
 
 ---
 
-## Style Guides
+# Style Guides
 
 ### Backend:
 
